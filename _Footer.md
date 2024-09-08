@@ -1,3 +1,4 @@
 ---
 ## **Trendlink Documentation**  
-For more information, visit [GitHub repository](https://github.com/IIIA-KO/Trendlink).
+- [Wiki Home](https://github.com/IIIA-KO/Trendlink/wiki)
+- For more information, visit [GitHub repository](https://github.com/IIIA-KO/Trendlink).
