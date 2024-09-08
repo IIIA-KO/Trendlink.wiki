@@ -7,7 +7,7 @@ Welcome to the **Trendlink** project documentation! This guide will help you und
 - [Overview](#overview)
 - [Architecture](architecture)
 - [Setup Guide](setup-guide)
-- [Contributing](contributing)
+- [Contributing Guide](contributing-guide)
 - [API Reference](api-reference)
 
 ## Overview
