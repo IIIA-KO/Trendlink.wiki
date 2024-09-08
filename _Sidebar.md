@@ -1,9 +1,9 @@
 # Trendlink Wiki
 
 ## Overview
-- [Home](Home)
-- [Setup Guide](Setup-Guide)
-- [Architecture](Architecture)
+- [🏠 Home](Home)
+- [🟢 Setup Guide](Setup-Guide)
+- [✏️ Architecture](Architecture)
 - [Contributing Guide](Contributing-Guide)
 
 ## Additional Resources
