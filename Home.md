@@ -19,6 +19,6 @@ Trendlink is a platform for discovering social media bloggers and integrating su
 - [Architecture](architecture): Learn more about the system's overall structure.
 - [Setup Guide](setup-guide): Follow instructions to get Trendlink up and running on your local environment.
 - [API Reference](api-reference): Check the API endpoints for integrating with the Trendlink backend.
-- [Contributing](contributing): Guidelines on how to contribute to the project.
+- [Contributing-guide](contributing-guide): Guidelines on how to contribute to the project.
 
 For additional help, feel free to consult the above sections.
