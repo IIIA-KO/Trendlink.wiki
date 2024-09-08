@@ -1,7 +1,7 @@
 # Trendlink Wiki
 
 ## Overview
-- 🏠 [Home](Home)
+- [Home](Home)
 - [Setup Guide](Setup-Guide)
 - [Architecture](Architecture)
 - [API Reference](API-Reference)
