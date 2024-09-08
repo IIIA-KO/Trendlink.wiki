@@ -1,5 +1,10 @@
 # Setup Guide
 
+## Requirements
+- Docker
+- Docker Compose
+- Node.js (for client dependencies)
+
 ### **Step 1:** Clone the Repository
 ```cmd
 git clone https://github.com/IIIA-KO/Trendlink.git
