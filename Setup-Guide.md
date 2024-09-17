@@ -13,7 +13,8 @@ git clone https://github.com/IIIA-KO/Trendlink.git
 ### **Step 2:** Create an .env file
 Navigate to the `src/client-app` directory and create an `.env` file with the following content:
 ```cmd
-env content to include
+VITE_API_URL="YOUR API"
+VITE_GOOGLE_CLIENT_ID="YOUR GOOGLE CLIENT ID"
 ```
 
 ### **Step 3:** Configure secrets.json file
